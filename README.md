@@ -8,6 +8,15 @@
 
 A personal banking dashboard on smoked glass: balance, the month's budget, six months of spending, a Spending view where switching the month recounts the total and re-sorts the categories, the month's purchases of a category and a transaction page with card, time and receipt. Every total is summed from the rows below it. Vanilla HTML/CSS/JS, zero dependencies.
 
+## All VECTOR Bank screens
+
+One app, one repo. Each folder is its own copy of the bank with its own screens and data.
+
+| Feature | Live demo | Code |
+|---|---|---|
+| Monthly spending: switch the month, open a category, inspect a transaction | [vector-bank](https://veraetogrex-portfolio.github.io/vector-bank/) | [root](./) |
+| Analytics: pick a day on the balance chart, a category in the ring, a week of cash flow and a budget limit — one month of payments behind every number | [vector-bank/analytics](https://veraetogrex-portfolio.github.io/vector-bank/analytics/) | [`analytics/`](analytics/) |
+
 ## Try it
 
 - The dashboard opens on Overview for May 2026: a balance of $4,820.00, May spending of $1,284 (80% of the budget), six months of spending as bars and the last 8 transactions.
